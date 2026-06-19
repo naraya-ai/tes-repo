@@ -1,18 +1,5 @@
-# tes-repo
+# Tes Repo
 
-Repo percobaan untuk naraya-ai.
+Repo untuk uji commit dan push via Naraya CLI.
 
-## Deskripsi
-
-Repo ini dibuat untuk testing clone + commit flow dari NaraCLI.
-
-## Cara Pakai
-
-```bash
-git clone https://github.com/naraya-ai/tes-repo.git
-cd tes-repo
-```
-
-## Lisensi
-
-Internal — PT Naraya Teknologi Indonesia.
+Generated on 2026-06-20.
